@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>شاورما وبورجر كنزي - الموقع الرسمي الفاخر</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+
+<style>
+:root {
+--primary-color: #ff4757;
+--secondary-color: #ffa502;
+--dark-color: #1e2229;
+--bg-light: #f5f6fa;
+--white: #ffffff;
+--text-muted: #747d8c;
+}
+
+* {
+box-sizing: border-box;
+margin: 0;
+padding: 0;
+font-family: 'Cairo', sans-serif;
+scroll-behavior: smooth;
+}
+
+body {
+background-color: var(--bg-light);
+color: var(--dark-color);
+overflow-x: hidden;
+}
+
+/* الهيدر الفخم */
+header {
+background-color: rgba(30, 34, 41, 0.96);
+backdrop-filter: blur(10px);
+position: sticky;
+top: 0;
+z-index: 1000;
+padding: 20px 8%;
+display: flex;
+justify-content: space-between;
+align-items: center;
+box-shadow: 0 4px 30px rgba(0, 0, 0, 0.15);
+}
+
+.logo {
+font-size: 26px;
+font-weight: 900;
+color: var(--secondary-color);
+text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+}
+
+nav a {
+color: var(--white);
+text-decoration: none;
+margin-right: 25px;
+font-weight: 700;
+font-size: 16px;
+transition: 0.3s ease;
+}
+
+nav a:hover {
+color: var(--primary-color);
+}
+
+/* بنر الواجهة الضخم عالي الجودة */
+.hero {
+background: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.75)), url('https://images.unsplash.com/photo-1555939594-58d7cb561ad1?q=80&w=1600') no-repeat center center/cover;
+height: 80vh;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+color: var(--white);
+text-align: center;
+padding: 0 20px;
+}
+
+.hero h1 {
+font-size: 64px;
+font-weight: 900;
+margin-bottom: 20px;
+color: var(--secondary-color);
+text-shadow: 0 4px 10px rgba(0,0,0,0.5);
+letter-spacing: 1px;
+}
+
+.hero p {
+font-size: 26px;
+margin-bottom: 40px;
+max-width: 800px;
+font-weight: 400;
+text-shadow: 0 2px 5px rgba(0,0,0,0.5);
+}
+
+.cta-buttons {
+display: flex;
+gap: 20px;
+flex-wrap: wrap;
+justify-content: center;
+}
+
+.btn {
+padding: 15px 40px;
+font-size: 18px;
+font-weight: 700;
+border-radius: 50px;
+text-decoration: none;
+transition: transform 0.3s ease, box-shadow 0.3s ease;
+box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+.btn-primary { background-color: var(--primary-color); color: var(--white); }
+.btn-primary:hover { transform: translateY(-3px); box-shadow: 0 6px 20px rgba(255, 71, 87, 0.4); }
+.btn-whatsapp { background-color: #2ed573; color: var(--white); }
+.btn-whatsapp:hover { transform: translateY(-3px); box-shadow: 0 6px 20px rgba(46, 213, 115, 0.4); }
+
+/* أقسام المنيو الكبيرة والفخمة */
+.section {
+padding: 80px 8%;
+max-width: 1400px;
+margin: 0 auto;
+}
+
+.section-title {
+text-align: center;
+font-size: 42px;
+font-weight: 900;
+margin-bottom: 50px;
+color: var(--dark-color);
+position: relative;
+}
+
+.section-title::after {
+content: '';
+display: block;
+width: 100px;
+height: 6px;
+background: linear-gradient(90deg, var(--primary-color), var(--secondary-color));
+margin: 15px auto 0;
+border-radius: 10px;
+}
+
+.category-wrapper {
+background: var(--white);
+border-radius: 24px;
+padding: 40px;
+margin-bottom: 60px;
+box-shadow: 0 15px 40px rgba(0,0,0,0.05);
+border: 1px solid rgba(0,0,0,0.02);
+}
+
+/* بانر الصورة المخصص لكل قسم بالمنيو */
+.category-banner-img {
+width: 100%;
+height: 320px;
+object-fit: cover;
+border-radius: 18px;
+margin-bottom: 30px;
+box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+}
+
+.category-header {
+font-size: 30px;
+font-weight: 900;
+color: var(--dark-color);
+margin-bottom: 30px;
+display: flex;
+align-items: center;
+gap: 10px;
+}
+
+/* تصميم كروت الأطباق الكبير والفخم */
+.grid-items {
+display: grid;
+grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+gap: 25px;
+}
+
+.dish-card {
+background: #fafafa;
+border-radius: 16px;
+padding: 25px;
+display: flex;
+justify-content: space-between;
+align-items: center;
+box-shadow: 0 4px 10px rgba(0,0,0,0.02);
+border-right: 6px solid var(--dark-color);
+transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+.dish-card:hover {
+transform: translateY(-5px);
+background: var(--white);
+border-right-color: var(--primary-color);
+box-shadow: 0 12px 25px rgba(0,0,0,0.08);
+}
+
+.dish-info {
+text-align: right;
+padding-left: 15px;
+}
+
+.dish-name {
+font-size: 20px;
+font-weight: 700;
+color: var(--dark-color);
+}
+
+.dish-desc {
+font-size: 14px;
+color: var(--text-muted);
+margin-top: 6px;
+line-height: 1.5;
+}
+
+.dish-price {
+font-size: 18px;
+font-weight: 900;
+color: #d32f2f;
+white-space: nowrap;
+background: #ffeaa7;
+padding: 6px 16px;
+border-radius: 30px;
+box-shadow: inset 0 -2px 0 rgba(0,0,0,0.1);
+}
+
+/* تنسيق جدول السناكات الاحترافي الفاخر */
+.snack-table-container {
+overflow-x: auto;
+margin-top: 20px;
+border-radius: 16px;
+box-shadow: 0 5px 15px rgba(0,0,0,0.03);
+}
+
+.snack-table {
+width: 100%;
+border-collapse: collapse;
+text-align: right;
+}
+
+.snack-table th, .snack-table td {
+padding: 16px 20px;
+border-bottom: 1px solid #eeeeee;
+}
+
+.snack-table th {
+background-color: var(--dark-color);
+color: white;
+font-weight: 700;
+font-size: 16px;
+}
+
+.snack-table tr:nth-child(even) {
+background-color: #f9f9f9;
+}
+
+.snack-table tr:hover {
+background-color: #fff3f3;
+}
+
+/* قسم المراجعات والتقييمات الفخم */
+.reviews-section {
+background: linear-gradient(135deg, #ffa502, #ff7f50);
+padding: 80px 8%;
+text-align: center;
+color: var(--white);
+}
+
+.review-card {
+background: var(--white);
+max-width: 800px;
+margin: 30px auto;
+padding: 40px;
+border-radius: 24px;
+border-right: 10px solid var(--primary-color);
+text-align: right;
+box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+color: var(--dark-color);
+}
+
+/* قسم التواصل والمعلومات */
+.contact-grid {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+gap: 30px;
+margin-top: 40px;
+}
+
+.contact-card {
+background: var(--white);
+padding: 35px;
+border-radius: 24px;
+box-shadow: 0 10px 30px rgba(0,0,0,0.03);
+text-align: center;
+border: 1px solid rgba(0,0,0,0.01);
+}
+
+.contact-card h3 {
+margin-bottom: 15px;
+color: var(--primary-color);
+font-size: 22px;
+}
+
+footer {
+background-color: var(--dark-color);
+color: var(--white);
+text-align: center;
+padding: 30px;
+font-size: 15px;
+border-top: 4px solid var(--primary-color);
+}
+
+/* التوافق مع الهواتف الذكية الشاشات الصغيرة */
+@media (max-width: 768px) {
+header { flex-direction: column; gap: 15px; padding: 15px; }
+.hero h1 { font-size: 40px; }
+.hero p { font-size: 18px; }
+.category-banner-img { height: 200px; }
+.section { padding: 40px 5%; }
+}
+</style>
+</head>
+<body>
+
+<!-- الهيدر والبار العلوي للملاحة -->
+<header>
+<div class="logo">🍔 شاورما وبورجر كنزي</div>
+<nav>
+<a href="#home">الرئيسية</a>
+<a href="#menu">قائمة المأكولات</a>
+<a href="#reviews">التجربة والتقييم</a>
+<a href="#contact">طلب ودليفري</a>
+</nav>
+</header>
+
+<!-- واجهة ترحيبية ضخمة تلفت الانتباه وتبرز الفخامة -->
+<section class="hero" id="home">
+<h1>شاورما وبورجر كنزي</h1>
+<p>مفهوم جديد للفخامة والمذاق الغني في عالم الشاورما والوجبات السريعة بالرصيفة. نطهو بشغف لنقدم لك تجربة تفوق توقعاتك.</p>
+<div class="cta-buttons">
+<a href="tel:0790205444" class="btn btn-primary">اطلب دليفري الآن 📞</a>
+<a href="https://wa.me/962790205444" target="_blank" class="btn btn-whatsapp">طلب سريع عبر واتساب 💬</a>
+</div>
+</section>
+
+<!-- قسم المنيو الفاخر مع صور مخصصة لكل صنف -->
+<section class="section" id="menu">
+<h2 class="section-title">قائمة الطعام الفاخرة</h2>
+
+<!-- 1. وجبات الشاورما -->
+<div class="category-wrapper">
+<!-- صورة عرض فخمة للشاورما العربي والسوبر -->
+<img src="https://images.unsplash.com/photo-1644614297753-4dc919f88c58?q=80&w=1200" alt="وجبات شاورما كنزي" class="category-banner-img">
+<div class="category-header">🌯 وجبات وسندويشات الشاورما الأصيلة</div>
+<div class="grid-items">
+<div class="dish-card"><div class="dish-info"><div class="dish-name">وجبة شاورما عادي</div></div><div class="dish-price">2.00 د.أ</div></div>
+<div class="dish-card"><div class="dish-info"><div class="dish-name">وجبة شاورما سوبر</div></div><div class="dish-price">2.60 د.أ</div></div>
+<div class="dish-card"><div class="dish-info"><div class="dish-name">وجبة شاورما دبل</div></div><div class="dish-price">3.10 د.أ</div></div>
+<div class="dish-card"><div class="dish-info"><div class="dish-name">وجبة شاورما تربل</div></div><div class="dish-price">4.00 د.أ</div></div>
+<div class="dish-card"><div class="dish-info"><div class="dish-name">وجبة شاورما دايت</div></div><div class="dish-price">2.25 د.أ</div></div>
+<div class="dish-card"><div class="dish-info"><div class="dish-name">وجبة شاورما حلبي</div></div><div class="dish-price">3.50 د.أ</div></div>
+<div class="dish-card"><div class="dish-info"><div class="dish-name">وجبة شاورما إيطالي</div></div><div class="dish-price">3.50 د.أ</div></div>
+<div class="dish-card"><div class="dish-info"><div class="dish-name">وجبة شاورما مكسيكي</div></div><div class="dish-price">2.25 د.أ</div></div>
+<div class="dish-card"><div class="dish-info"><div class="dish-name">ساندويش شاورما صغير</div></div><div class="dish-price">0.50 د.أ</div></div>
+<div class="dish-card"><div class="dish-info"><div class="dish-name">ساندويش شاورما كبير</div></div><div class="dish-price">1.20 د.أ</div></div>
+</div>
+</div>
+
+<!-- 2. الوجبات العائلية والشبابية والجمعات -->
+<div class="category-wrapper">
+<!-- صورة وليمة ووجبة عائلية كبيرة ملفتة للنظر -->
+<img src="https://images.unsplash.com/photo-1560684352-8497838a2229?q=80&w=1200" alt="وجبات عائلية" class="category-banner-img">
+<div class="category-header">👨‍👩‍👧‍👦 صواني ووجبات الجمعات والعائلات</div>
+<div class="grid-items">
+<div class="dish-card">
+<div class="dish-info">
+<div class="dish-name">وجبة شبابية (4 أشخاص)</div>
+<div class="dish-desc">5 سندويشات ضخمة + بطاطا عائلية + 1 لتر كولا + مقبلات مشكلة</div>
+</div>
+<div class="dish-price">7.00 د.أ</div>
+</div>
+<div class="dish-card">
+<div class="dish-info">
+<div class="dish-name">وجبة إقتصادية ممتدة</div>
+<div class="dish-desc">8 سندويشات شاورما + بطاطا ذهبية + 1 لتر كولا + كريم ثوم ومقبلات</div>
+</div>
+<div class="dish-price">11.00 د.أ</div>
+</div>
+<div class="dish-card">
+<div class="dish-info">
+<div class="dish-name">وجبة عائلية ضخمة (10 أشخاص)</div>
+<div class="dish-desc">10 سندويشات كاملة + بطاطا وفير + 2 لتر كولا بارد + تشكيلة مقبلات</div>
+</div>
+<div class="dish-price">14.00 د.أ</div>
+</div>
+<div class="dish-card">
+<div class="dish-info">
+<div class="dish-name">وجبة أطفال الممتعة</div>
+<div class="dish-desc">1 ساندويش برجر أطفال + بطاطا مقرمشة + قطع ناجتس مقلية + عصير منعش</div>
+</div>
+<div class="dish-price">1.80 د.أ</div>
+</div>
+</div>
+</div>
+
+<!-- 3. السناكات والسندويشات الفرنسية -->
+<div class="category-wrapper">
+<!-- صورة بورجر وسناكات وستيكات فاخرة وعالية الدقة -->
+<img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?q=80&w=1200" alt="سناكات وبورجر كنزي" class="category-banner-img">
+<div class="category-header">🍔 سناكات كنزي المميزة وسندويشات السنّاج</div>
+<p style="text-align: right; color: var(--text-muted); margin-bottom: 20px; font-size: 15px; font-weight: 600;">أسعار حصرية وخيارات متعددة حسب اختيارك وتفضيلك:</p>
+<div class="snack-table-container">
+<table class="snack-table">
+<thead>
+<tr>
+<th>الصنف والسناك</th>
+<th>سندويش عادي (د.أ)</th>
+<th>فرنسي فاخر (د.أ)</th>
+<th>وجبة كاملة (د.أ)</th>
+<th>سناك صباح كنزي (د.أ)</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>فاهيتا عالمية</td><td>1.00</td><td>1.50</td><td>2.50</td><td>1.80 / 2.80</td></tr>
+<tr><td>تتشكن سبايسي حار</td><td>1.00</td><td>1.50</td><td>2.50</td><td>1.80 / 2.80</td></tr>
+<tr><td>باربيكيو دجاج</td><td>1.00</td><td>1.50</td><td>2.50</td><td>1.80 / 2.80</td></tr>
+<tr><td>هوت دوغ سبيشال</td><td>1.00</td><td>1.50</td><td>2.50</td><td>1.80 / 2.80</td></tr>
+<tr><td>دجاج بالكريمة الغنية</td><td>1.00</td><td>1.50</td><td>2.50</td><td>1.80 / 2.80</td></tr>
+<tr><td>ديناميت الشهير</td><td>1.00</td><td>1.50</td><td>2.50</td><td>1.80 / 2.80</td></tr>
+<tr><td>ستيك لحمة بقري صافي</td><td>1.00</td><td>1.50</td><td>2.50</td><td>1.80 / 2.80</td></tr>
+<tr><td>زنجر حار جداً</td><td>1.00</td><td>1.50</td><td>2.50</td><td>1.80 / 2.80</td></tr>
+<tr><td>زنجر عادي كريسبي</td><td>1.00</td><td>1.50</td><td>2.50</td><td>1.80 / 2.80</td></tr>
+<tr><td>كوردن بلو الملوكي</td><td>1.00</td><td>1.50</td><td>2.50</td><td>1.80 / 2.80</td></tr>
+<tr><td>كاسبر ستيك سبيشال</td><td>1.00</td><td>1.50</td><td>2.50</td><td>1.80 / 2.80</td></tr>
+<tr><td>شيش طاووق مشوي</td><td>1.00</td><td>1.50</td><td>2.50</td><td>1.80 / 2.80</td></tr>
+<tr><td>سبايسي كريمة مقرمش</td><td>1.00</td><td>1.50</td><td>2.50</td><td>1.80 / 2.80</td></tr>
+<tr><td>سبايسي باربيكيو لقمة</td><td>1.00</td><td>1.50</td><td>2.50</td><td>1.80 / 2.80</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+
+<!-- 4. المقرمشات والبطاطا المخصصة والصوصات -->
+<div class="category-wrapper">
+<!-- صورة لبطاطا الفرايز المليئة بالجبن والصوص المقرمش -->
+<img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?q=80&w=1200" alt="مقبلات وفرايز" class="category-banner-img">
+<div class="category-header">🍟 طلبات جانبية ومقبلات وفرينش فرايز غنية بالجبن</div>
+<div class="grid-items">
+<div class="dish-card"><div class="dish-info"><div class="dish-name">صحن بطاطا وودجز</div></div><div class="dish-price">2.50 د.أ</div></div>
+<div class="dish-card"><div class="dish-info"><div class="dish-name">فاهيتا فرايز المميزة</div></div><div class="dish-price">2.50 د.أ</div></div>
+<div class="dish-card"><div class="dish-info"><div class="dish-name">باربيكيو فرايز المقرمشة</div></div><div class="dish-price">2.50 د.أ</div></div>
+<div class="dish-card"><div class="dish-info"><div class="dish-name">كريمة فرايز الفخمة</div></div><div class="dish-price">2.50 د.أ</div></div>
+<div class="dish-card"><div class="dish-info"><div class="dish-name">ستيك فرايز الغني</div></div><div class="dish-price">2.50 د.أ</div></div>
+<div class="dish-card"><div class="dish-info"><div class="dish-name">جوني فرايز الأسطوري</div></div><div class="dish-price">2.50 د.أ</div></div>
+<div class="dish-card"><div class="dish-info"><div class="dish-name">علبة بطاطا كبير جداً</div></div><div class="dish-price">1.00 د.أ</div></div>
+<div class="dish-card"><div class="dish-info"><div class="dish-name">علبة بطاطا صغير مقرمش</div></div><div class="dish-price">0.50 د.أ</div></div>
+<div class="dish-card"><div class="dish-info"><div class="dish-name">أصابع موزاريلا سايحة (6 قطع)</div></div><div class="dish-price">1.90 د.أ</div></div>
+<div class="dish-card"><div class="dish-info"><div class="dish-name">حلقات بصل ذهبية (7 قطع)</div></div><div class="dish-price">1.90 د.أ</div></div>
+<div class="dish-card"><div class="dish-info"><div class="dish-name">فوتوتشيني إيطالي مع دجاج وصوص</div></div><div class="dish-price">3.00 د.أ</div></div>
+<div class="dish-card"><div class="dish-info"><div class="dish-name">مشروب بيبسي بارد</div></div><div class="dish-price">0.40 د.أ</div></div>
+</div>
+</div>
+
+<!-- 5. قسم العصائر والكوكتيلات الملكية الشهير بها -->
+<div class="category-wrapper">
+<!-- صورة مذهلة وملونة للكوكتيلات الفاخرة والعصائر الطبيعية الاستوائية -->
+<img src="https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?q=80&w=1200" alt="عصائر طبيعية فخمة" class="category-banner-img">
+<div class="category-header">🍹 ركن العصائر الفريش والكوكتيلات الملكية الاستثنائية</div>
+<div class="grid-items">
+<div class="dish-card">
+<div class="dish-info">
+<div class="dish-name">كوكتيل فخفخينا بيكاسو الملكي 🔥</div>
+<div class="dish-desc">قطع فواكه موسمية طازجة، مغطاة بالقشطة البلدية الفاخرة، المكسرات المحمصة، والعسل الطبيعي النقي.</div>
+</div>
+<div class="dish-price">2.00 د.أ</div>
+</div>
+<div class="dish-card">
+<div class="dish-info">
+<div class="dish-name">عصائر طبيعية فريش باردة</div>
+<div class="dish-desc">برتقال معصور، ليمون ونعناع منعش، مانجو استوائية، فراولة طبيعية مركزة.</div>
+</div>
+<div class="dish-price">1.25 د.أ</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- تقييمات ومراجعات زبائن المطعم الصادقة من جوجل مابز لزيادة ثقة المشتري -->
+<section class="reviews-section" id="reviews">
+<h2 class="section-title" style="color: white;">ماذا يقول زبائننا؟ ⭐⭐⭐⭐⭐ (4.0/5)</h2>
+<div class="review-card">
+<p style="font-size: 20px; font-style: italic; font-weight: 600; line-height: 1.8; color: var(--dark-color);">
+"مستحيل تلاقي مطعم بكل الأردن يظبطلك كاسة فخفخينا زي مطعم كنزي! شغل نظيف ومرتب، وبالذات الشاب اللي بيسوي الكوكتيلات فنان ومبدع، بنصح الكل يجرب السناكات والشاورما عندهم بدون تردد!"
+</p>
+<p style="margin-top: 20px; font-weight: 900; color: var(--primary-color); font-size: 16px;">— زبائن ومراجعي خرائط جوجل بالرصيفة</p>
+</div>
+</section>
+
+<!-- معلومات فرع المطعم والطلب والتوصيل السريع -->
+<section class="section" id="contact">
+<h2 class="section-title">موقعنا وخدمة الدليفري</h2>
+<div class="contact-grid">
+<div class="contact-card">
+<h3>📍 فرع المطعم الرئيسي</h3>
+<p style="font-weight: 700; font-size: 18px;">الأردن، الرصيفة، شارع 30</p>
+<p style="color: var(--text-muted); font-size: 14px; margin-top: 10px;">بلس كود: 22HR+MR الرصيفة</p>
+</div>
+<div class="contact-card">
+<h3>🕒 ساعات تقديم الطعام</h3>
+<p style="font-size: 16px;">مستعدون لخدمتكم طوال اليوم</p>
+<p style="font-weight: 900; color: var(--primary-color); font-size: 20px; margin-top: 8px;">حتى الساعة 3:20 صباحاً</p>
+</div>
+<div class="contact-card">
+<h3>📞 الخط الساخن للطلب الفوري</h3>
+<p style="font-size: 15px; color: var(--text-muted);">طعام سفري وتوصيل سريع وآمن لكافة مناطق الرصيفة</p>
+<p style="font-size: 26px; font-weight: 900; margin-top: 15px;"><a href="tel:0790205444" style="color: var(--primary-color); text-decoration: none;">07 9020 5444</a></p>
+</div>
+</div>
+</section>
+
+<!-- حقوق النشر والفوتر -->
+<footer>
+<p>&copy; 2026 مطعم وعصائر شاورما كنزي - الرصيفة. تصميم وبرمجة فخمة جاهزة للعرض.</p>
+</footer>
+
+</body>
+</html>
